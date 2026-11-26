@@ -1,14 +1,12 @@
 ### Hi there 👋
 
-Web & Android Developer, 6+ years
+Web & Android Developer
 
 - Created a fully working Programming Language named `Chemical` + `LSP`
 - Published more than 7 apps on Play Store
 - Created many websites and `PWA's` with `Typescript`, `React`, `SolidJS`
 - Deployed Backends built with `Golang` and `NodeJS`
 - Years of experience in Android Development from Old Views to Modern `Jetpack Compose` + `Kotlin Multiplatform`
-
-🔭 Checkout my organization [Qinetik](https://github.com/Qinetik/)
 
 ![](https://komarev.com/ghpvc/?username=wakaztahir)
 
